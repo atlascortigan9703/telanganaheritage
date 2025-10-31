@@ -29,12 +29,12 @@ const heritageSites = [
     },
     {
         id: 4,
-        name: "Historic Grand Mosque",
+        name: "Ancient Jain Temple Complex",
         district: "southern",
-        religion: "islamic",
-        image: "https://images.unsplash.com/photo-1580330510113-511c887a078f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80",
-        description: "An architectural marvel from the 14th century featuring exquisite calligraphy and geometric patterns.",
-        importance: "Exemplifies the fusion of local and Islamic architectural styles and serves as a center for community gathering."
+        religion: "jain",
+        image: "https://images.unsplash.com/photo-1604594849809-dfedbc827105?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80",
+        description: "An exquisite temple complex renowned for its marble craftsmanship and intricate detailing, dedicated to Jain Tirthankaras.",
+        importance: "Exemplifies the principles of non-violence and spiritual purity central to Jain philosophy through its architectural beauty."
     },
     {
         id: 5,
